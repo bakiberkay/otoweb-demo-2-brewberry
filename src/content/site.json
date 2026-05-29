@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 1,
+  "id": "brewberry",
+  "meta": {
+    "brand": {
+      "nameStringId": "str_brand_name",
+      "taglineStringId": "str_brand_tagline",
+      "logoAssetId": "ast_logo"
+    },
+    "contact": {
+      "emailStringId": "str_contact_email",
+      "phoneStringId": "str_contact_phone",
+      "addressStringId": "str_contact_address"
+    },
+    "social": [
+      "soc_instagram",
+      "soc_facebook"
+    ],
+    "seo": {
+      "defaultTitleStringId": "str_seo_default_title",
+      "defaultDescriptionStringId": "str_seo_default_description",
+      "defaultOgImageAssetId": "ast_og_default"
+    }
+  },
+  "i18n": {
+    "canonical": "en",
+    "targets": []
+  },
+  "theme": {
+    "themeName": "soft"
+  },
+  "pages": [
+    {
+      "id": "pg_home",
+      "slug": "",
+      "navLabelStringId": "str_nav_home",
+      "sectionIds": [
+        "sec_home_hero",
+        "sec_home_features",
+        "sec_home_testimonials",
+        "sec_shared_cta"
+      ],
+      "editorMeta": {
+        "label": "Home",
+        "showInNav": true
+      }
+    },
+    {
+      "id": "pg_about",
+      "slug": "about",
+      "navLabelStringId": "str_nav_about",
+      "sectionIds": [
+        "sec_about_hero",
+        "sec_about_intro",
+        "sec_about_story"
+      ],
+      "editorMeta": {
+        "label": "About",
+        "showInNav": true
+      }
+    },
+    {
+      "id": "pg_services",
+      "slug": "services",
+      "navLabelStringId": "str_nav_services",
+      "sectionIds": [
+        "sec_services_hero",
+        "sec_services_list",
+        "sec_shared_cta"
+      ],
+      "editorMeta": {
+        "label": "Services",
+        "showInNav": true
+      }
+    },
+    {
+      "id": "pg_contact",
+      "slug": "contact",
+      "navLabelStringId": "str_nav_contact",
+      "sectionIds": [
+        "sec_contact_hero",
+        "sec_contact_form"
+      ],
+      "editorMeta": {
+        "label": "Contact",
+        "showInNav": true
+      }
+    }
+  ],
+  "sections": {
+    "sec_home_hero": {
+      "id": "sec_home_hero",
+      "editorMeta": {
+        "label": "Home — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "eyebrowStringId": "str_home_hero_eyebrow",
+      "headlineStringId": "str_home_hero_headline",
+      "subheadStringId": "str_home_hero_subhead",
+      "primaryCtaLabelStringId": "str_home_hero_cta_primary",
+      "primaryCtaHref": "/services",
+      "secondaryCtaLabelStringId": "str_home_hero_cta_secondary",
+      "secondaryCtaHref": "/contact",
+      "backgroundAssetId": "ast_home_hero_bg"
+    },
+    "sec_home_features": {
+      "id": "sec_home_features",
+      "editorMeta": {
+        "label": "Home — Why Brewberry"
+      },
+      "type": "features",
+      "variant": "grid-3",
+      "headingStringId": "str_home_features_heading",
+      "introStringId": "str_home_features_intro",
+      "featureIds": [
+        "ftr_small_batch",
+        "ftr_ethical",
+        "ftr_fresh"
+      ]
+    },
+    "sec_home_testimonials": {
+      "id": "sec_home_testimonials",
+      "editorMeta": {
+        "label": "Home — Testimonials"
+      },
+      "type": "testimonials",
+      "variant": "grid",
+      "headingStringId": "str_home_testimonials_heading",
+      "testimonialIds": [
+        "tst_one",
+        "tst_two",
+        "tst_three"
+      ]
+    },
+    "sec_shared_cta": {
+      "id": "sec_shared_cta",
+      "editorMeta": {
+        "label": "Shared — Footer CTA"
+      },
+      "type": "cta",
+      "variant": "banner",
+      "headingStringId": "str_cta_heading",
+      "bodyStringId": "str_cta_body",
+      "primaryCtaLabelStringId": "str_cta_primary_label",
+      "primaryCtaHref": "/contact",
+      "secondaryCtaLabelStringId": "str_cta_secondary_label",
+      "secondaryCtaHref": "/services"
+    },
+    "sec_about_hero": {
+      "id": "sec_about_hero",
+      "editorMeta": {
+        "label": "About — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "headlineStringId": "str_about_hero_headline",
+      "subheadStringId": "str_about_hero_subhead",
+      "backgroundAssetId": "ast_about_hero_bg"
+    },
+    "sec_about_intro": {
+      "id": "sec_about_intro",
+      "editorMeta": {
+        "label": "About — Values & approach"
+      },
+      "type": "text-block",
+      "variant": "two-column",
+      "eyebrowStringId": "str_about_intro_eyebrow",
+      "headingStringId": "str_about_intro_heading",
+      "bodyStringId": "str_about_intro_body",
+      "secondaryBodyStringId": "str_about_intro_body_secondary"
+    },
+    "sec_about_story": {
+      "id": "sec_about_story",
+      "editorMeta": {
+        "label": "About — Our story (markdown)"
+      },
+      "type": "rich-text",
+      "contentStringId": "str_about_story_content"
+    },
+    "sec_services_hero": {
+      "id": "sec_services_hero",
+      "editorMeta": {
+        "label": "Services — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "headlineStringId": "str_services_hero_headline",
+      "subheadStringId": "str_services_hero_subhead",
+      "backgroundAssetId": "ast_services_hero_bg"
+    },
+    "sec_services_list": {
+      "id": "sec_services_list",
+      "editorMeta": {
+        "label": "Services — Offerings"
+      },
+      "type": "services",
+      "variant": "cards",
+      "headingStringId": "str_services_list_heading",
+      "introStringId": "str_services_list_intro",
+      "serviceIds": [
+        "svc_single_origin",
+        "svc_house_blend",
+        "svc_subscription",
+        "svc_wholesale"
+      ]
+    },
+    "sec_contact_hero": {
+      "id": "sec_contact_hero",
+      "editorMeta": {
+        "label": "Contact — Hero"
+      },
+      "type": "hero",
+      "variant": "centered",
+      "headlineStringId": "str_contact_hero_headline",
+      "subheadStringId": "str_contact_hero_subhead"
+    },
+    "sec_contact_form": {
+      "id": "sec_contact_form",
+      "editorMeta": {
+        "label": "Contact — Form"
+      },
+      "type": "contact-form",
+      "headingStringId": "str_contact_form_heading",
+      "introStringId": "str_contact_form_intro",
+      "fields": [
+        {
+          "name": "name",
+          "kind": "text",
+          "labelStringId": "str_contact_form_field_name",
+          "required": true
+        },
+        {
+          "name": "email",
+          "kind": "email",
+          "labelStringId": "str_contact_form_field_email",
+          "required": true
+        },
+        {
+          "name": "message",
+          "kind": "textarea",
+          "labelStringId": "str_contact_form_field_message",
+          "required": true
+        }
+      ],
+      "submitLabelStringId": "str_contact_form_submit",
+      "successMessageStringId": "str_contact_form_success",
+      "errorMessageStringId": "str_contact_form_error",
+      "routing": {
+        "kind": "netlify-forms",
+        "destination": ""
+      }
+    }
+  },
+  "entities": {
+    "testimonials": {
+      "tst_one": {
+        "id": "tst_one",
+        "quoteStringId": "str_tst_one_quote",
+        "authorStringId": "str_tst_one_author",
+        "roleStringId": "str_tst_one_role"
+      },
+      "tst_two": {
+        "id": "tst_two",
+        "quoteStringId": "str_tst_two_quote",
+        "authorStringId": "str_tst_two_author",
+        "roleStringId": "str_tst_two_role"
+      },
+      "tst_three": {
+        "id": "tst_three",
+        "quoteStringId": "str_tst_three_quote",
+        "authorStringId": "str_tst_three_author",
+        "roleStringId": "str_tst_three_role"
+      }
+    },
+    "services": {
+      "svc_single_origin": {
+        "id": "svc_single_origin",
+        "titleStringId": "str_svc_single_origin_title",
+        "descriptionStringId": "str_svc_single_origin_desc",
+        "priceStringId": "str_svc_single_origin_price",
+        "ctaLabelStringId": "str_svc_single_origin_cta",
+        "ctaHref": "/contact",
+        "iconAssetId": "ast_icon_bean"
+      },
+      "svc_house_blend": {
+        "id": "svc_house_blend",
+        "titleStringId": "str_svc_house_blend_title",
+        "descriptionStringId": "str_svc_house_blend_desc",
+        "priceStringId": "str_svc_house_blend_price",
+        "ctaLabelStringId": "str_svc_house_blend_cta",
+        "ctaHref": "/contact",
+        "iconAssetId": "ast_icon_cup"
+      },
+      "svc_subscription": {
+        "id": "svc_subscription",
+        "titleStringId": "str_svc_subscription_title",
+        "descriptionStringId": "str_svc_subscription_desc",
+        "priceStringId": "str_svc_subscription_price",
+        "ctaLabelStringId": "str_svc_subscription_cta",
+        "ctaHref": "/contact",
+        "iconAssetId": "ast_icon_box"
+      },
+      "svc_wholesale": {
+        "id": "svc_wholesale",
+        "titleStringId": "str_svc_wholesale_title",
+        "descriptionStringId": "str_svc_wholesale_desc",
+        "priceStringId": "str_svc_wholesale_price",
+        "ctaLabelStringId": "str_svc_wholesale_cta",
+        "ctaHref": "/contact",
+        "iconAssetId": "ast_icon_truck"
+      }
+    },
+    "features": {
+      "ftr_small_batch": {
+        "id": "ftr_small_batch",
+        "titleStringId": "str_ftr_small_batch_title",
+        "descriptionStringId": "str_ftr_small_batch_desc",
+        "iconAssetId": "ast_icon_flame"
+      },
+      "ftr_ethical": {
+        "id": "ftr_ethical",
+        "titleStringId": "str_ftr_ethical_title",
+        "descriptionStringId": "str_ftr_ethical_desc",
+        "iconAssetId": "ast_icon_leaf"
+      },
+      "ftr_fresh": {
+        "id": "ftr_fresh",
+        "titleStringId": "str_ftr_fresh_title",
+        "descriptionStringId": "str_ftr_fresh_desc",
+        "iconAssetId": "ast_icon_calendar"
+      }
+    },
+    "galleryItems": {},
+    "socialLinks": {
+      "soc_instagram": {
+        "id": "soc_instagram",
+        "platform": "instagram",
+        "handleStringId": "str_soc_instagram_handle",
+        "url": "https://instagram.com/brewberry"
+      },
+      "soc_facebook": {
+        "id": "soc_facebook",
+        "platform": "facebook",
+        "handleStringId": "str_soc_facebook_handle",
+        "url": "https://facebook.com/brewberry"
+      }
+    }
+  },
+  "strings": {
+    "str_brand_name": {
+      "source": "placeholder",
+      "canonical": "Brewberry",
+      "editorMeta": {
+        "label": "Brand name"
+      }
+    },
+    "str_brand_tagline": {
+      "source": "placeholder",
+      "canonical": "Small-batch coffee, roasted with care",
+      "editorMeta": {
+        "label": "Brand tagline"
+      }
+    },
+    "str_contact_email": {
+      "source": "placeholder",
+      "canonical": "hello@brewberry.example",
+      "editorMeta": {
+        "label": "Contact email"
+      }
+    },
+    "str_contact_phone": {
+      "source": "placeholder",
+      "canonical": "(555) 010-0199",
+      "editorMeta": {
+        "label": "Contact phone"
+      }
+    },
+    "str_contact_address": {
+      "source": "placeholder",
+      "canonical": "123 Roastery Lane, Your City",
+      "editorMeta": {
+        "label": "Contact address",
+        "multiline": true
+      }
+    },
+    "str_seo_default_title": {
+      "source": "placeholder",
+      "canonical": "Brewberry — Small-batch coffee roastery",
+      "editorMeta": {
+        "label": "Default page title"
+      }
+    },
+    "str_seo_default_description": {
+      "source": "placeholder",
+      "canonical": "Freshly roasted single-origin and blend coffees, delivered to homes, offices, and cafés.",
+      "editorMeta": {
+        "label": "Default meta description",
+        "maxLength": 160
+      }
+    },
+    "str_nav_home": {
+      "source": "placeholder",
+      "canonical": "Home",
+      "editorMeta": {
+        "label": "Nav: Home"
+      }
+    },
+    "str_nav_about": {
+      "source": "placeholder",
+      "canonical": "About",
+      "editorMeta": {
+        "label": "Nav: About"
+      }
+    },
+    "str_nav_services": {
+      "source": "placeholder",
+      "canonical": "Services",
+      "editorMeta": {
+        "label": "Nav: Services"
+      }
+    },
+    "str_nav_contact": {
+      "source": "placeholder",
+      "canonical": "Contact",
+      "editorMeta": {
+        "label": "Nav: Contact"
+      }
+    },
+    "str_home_hero_eyebrow": {
+      "source": "placeholder",
+      "canonical": "Small-batch · Ethically sourced · Freshly roasted",
+      "editorMeta": {
+        "label": "Home hero — eyebrow"
+      }
+    },
+    "str_home_hero_headline": {
+      "source": "placeholder",
+      "canonical": "Coffee roasted the way it should be.",
+      "editorMeta": {
+        "label": "Home hero — headline"
+      }
+    },
+    "str_home_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "We roast small batches of single-origin and blend coffees every week, then ship them out within days so every cup tastes its best.",
+      "editorMeta": {
+        "label": "Home hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_home_hero_cta_primary": {
+      "source": "placeholder",
+      "canonical": "Shop our coffees",
+      "editorMeta": {
+        "label": "Home hero — primary CTA label"
+      }
+    },
+    "str_home_hero_cta_secondary": {
+      "source": "placeholder",
+      "canonical": "Get in touch",
+      "editorMeta": {
+        "label": "Home hero — secondary CTA label"
+      }
+    },
+    "str_home_features_heading": {
+      "source": "placeholder",
+      "canonical": "Why Brewberry",
+      "editorMeta": {
+        "label": "Home features — heading"
+      }
+    },
+    "str_home_features_intro": {
+      "source": "placeholder",
+      "canonical": "Three things we care about in every bag we send out.",
+      "editorMeta": {
+        "label": "Home features — intro"
+      }
+    },
+    "str_ftr_small_batch_title": {
+      "source": "placeholder",
+      "canonical": "Small-batch roasting",
+      "editorMeta": {
+        "label": "Feature 1 — title"
+      }
+    },
+    "str_ftr_small_batch_desc": {
+      "source": "placeholder",
+      "canonical": "Every roast is small enough to taste, tweak, and dial in for the beans in front of us.",
+      "editorMeta": {
+        "label": "Feature 1 — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_ethical_title": {
+      "source": "placeholder",
+      "canonical": "Ethically sourced",
+      "editorMeta": {
+        "label": "Feature 2 — title"
+      }
+    },
+    "str_ftr_ethical_desc": {
+      "source": "placeholder",
+      "canonical": "We work with importers and farms that pay fairly and share traceable origin info.",
+      "editorMeta": {
+        "label": "Feature 2 — description",
+        "multiline": true
+      }
+    },
+    "str_ftr_fresh_title": {
+      "source": "placeholder",
+      "canonical": "Roasted to order",
+      "editorMeta": {
+        "label": "Feature 3 — title"
+      }
+    },
+    "str_ftr_fresh_desc": {
+      "source": "placeholder",
+      "canonical": "Bags ship within days of roasting, with the roast date stamped on every label.",
+      "editorMeta": {
+        "label": "Feature 3 — description",
+        "multiline": true
+      }
+    },
+    "str_home_testimonials_heading": {
+      "source": "placeholder",
+      "canonical": "What customers say",
+      "editorMeta": {
+        "label": "Home testimonials — heading"
+      }
+    },
+    "str_tst_one_quote": {
+      "source": "placeholder",
+      "canonical": "[Replace with a real customer quote]",
+      "editorMeta": {
+        "label": "Testimonial 1 — quote",
+        "multiline": true
+      }
+    },
+    "str_tst_one_author": {
+      "source": "placeholder",
+      "canonical": "Customer name",
+      "editorMeta": {
+        "label": "Testimonial 1 — author"
+      }
+    },
+    "str_tst_one_role": {
+      "source": "placeholder",
+      "canonical": "Home brewer",
+      "editorMeta": {
+        "label": "Testimonial 1 — role"
+      }
+    },
+    "str_tst_two_quote": {
+      "source": "placeholder",
+      "canonical": "[Replace with a real customer quote]",
+      "editorMeta": {
+        "label": "Testimonial 2 — quote",
+        "multiline": true
+      }
+    },
+    "str_tst_two_author": {
+      "source": "placeholder",
+      "canonical": "Customer name",
+      "editorMeta": {
+        "label": "Testimonial 2 — author"
+      }
+    },
+    "str_tst_two_role": {
+      "source": "placeholder",
+      "canonical": "Café owner",
+      "editorMeta": {
+        "label": "Testimonial 2 — role"
+      }
+    },
+    "str_tst_three_quote": {
+      "source": "placeholder",
+      "canonical": "[Replace with a real customer quote]",
+      "editorMeta": {
+        "label": "Testimonial 3 — quote",
+        "multiline": true
+      }
+    },
+    "str_tst_three_author": {
+      "source": "placeholder",
+      "canonical": "Customer name",
+      "editorMeta": {
+        "label": "Testimonial 3 — author"
+      }
+    },
+    "str_tst_three_role": {
+      "source": "placeholder",
+      "canonical": "Subscription customer",
+      "editorMeta": {
+        "label": "Testimonial 3 — role"
+      }
+    },
+    "str_cta_heading": {
+      "source": "placeholder",
+      "canonical": "Let's brew something good together",
+      "editorMeta": {
+        "label": "Shared CTA — heading"
+      }
+    },
+    "str_cta_body": {
+      "source": "placeholder",
+      "canonical": "Whether you're after a single bag, a monthly subscription, or wholesale for your café, we'd love to hear from you.",
+      "editorMeta": {
+        "label": "Shared CTA — body",
+        "multiline": true
+      }
+    },
+    "str_cta_primary_label": {
+      "source": "placeholder",
+      "canonical": "Get in touch",
+      "editorMeta": {
+        "label": "Shared CTA — primary button label"
+      }
+    },
+    "str_cta_secondary_label": {
+      "source": "placeholder",
+      "canonical": "Browse services",
+      "editorMeta": {
+        "label": "Shared CTA — secondary button label"
+      }
+    },
+    "str_about_hero_headline": {
+      "source": "placeholder",
+      "canonical": "Small roastery. Big love for coffee.",
+      "editorMeta": {
+        "label": "About hero — headline"
+      }
+    },
+    "str_about_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "Get to know the people, the beans, and the values behind every Brewberry bag.",
+      "editorMeta": {
+        "label": "About hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_about_intro_eyebrow": {
+      "source": "placeholder",
+      "canonical": "Our approach",
+      "editorMeta": {
+        "label": "About intro — eyebrow"
+      }
+    },
+    "str_about_intro_heading": {
+      "source": "placeholder",
+      "canonical": "Coffee with a story behind every cup",
+      "editorMeta": {
+        "label": "About intro — heading"
+      }
+    },
+    "str_about_intro_body": {
+      "source": "placeholder",
+      "canonical": "We believe great coffee starts long before the roast. That means building real relationships with the farms we buy from, paying fair prices, and being transparent about where every lot comes from.",
+      "editorMeta": {
+        "label": "About intro — body",
+        "multiline": true
+      }
+    },
+    "str_about_intro_body_secondary": {
+      "source": "placeholder",
+      "canonical": "In the roastery, we keep things small and hands-on. Every batch is cupped, dialled in, and tasted before it ever leaves our doors — because we only want to send out coffee we'd happily brew at home.",
+      "editorMeta": {
+        "label": "About intro — secondary body",
+        "multiline": true
+      }
+    },
+    "str_about_story_content": {
+      "source": "placeholder",
+      "canonical": "## Our story\n\nBrewberry started as a weekend obsession — a small drum roaster in a garage, a notebook full of cupping scores, and a growing list of friends who wanted in on the bags.\n\nA few years on, we're a full-time roastery serving home brewers, offices, and independent cafés. The setup is bigger, but the values haven't changed: roast small, taste everything, and only sell what we'd happily drink ourselves.\n\n## The team\n\nWe're a small crew of roasters, baristas, and packers who genuinely love this stuff. If you stop by the roastery, you'll probably be offered a cup before you've finished saying hello.",
+      "editorMeta": {
+        "label": "About — Story content (markdown)",
+        "multiline": true
+      }
+    },
+    "str_services_hero_headline": {
+      "source": "placeholder",
+      "canonical": "Ways to drink Brewberry",
+      "editorMeta": {
+        "label": "Services hero — headline"
+      }
+    },
+    "str_services_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "From a single bag at home to wholesale for your café, here's how we can help.",
+      "editorMeta": {
+        "label": "Services hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_services_list_heading": {
+      "source": "placeholder",
+      "canonical": "What we offer",
+      "editorMeta": {
+        "label": "Services list — heading"
+      }
+    },
+    "str_services_list_intro": {
+      "source": "placeholder",
+      "canonical": "All coffees are roasted to order and shipped within days.",
+      "editorMeta": {
+        "label": "Services list — intro"
+      }
+    },
+    "str_svc_single_origin_title": {
+      "source": "placeholder",
+      "canonical": "Single-origin coffees",
+      "editorMeta": {
+        "label": "Service 1 — title"
+      }
+    },
+    "str_svc_single_origin_desc": {
+      "source": "placeholder",
+      "canonical": "A rotating selection of single-origin lots, highlighting what's seasonal and exciting right now.",
+      "editorMeta": {
+        "label": "Service 1 — description",
+        "multiline": true
+      }
+    },
+    "str_svc_single_origin_price": {
+      "source": "placeholder",
+      "canonical": "From [price] / 250g",
+      "editorMeta": {
+        "label": "Service 1 — price"
+      }
+    },
+    "str_svc_single_origin_cta": {
+      "source": "placeholder",
+      "canonical": "Enquire",
+      "editorMeta": {
+        "label": "Service 1 — CTA label"
+      }
+    },
+    "str_svc_house_blend_title": {
+      "source": "placeholder",
+      "canonical": "House blends",
+      "editorMeta": {
+        "label": "Service 2 — title"
+      }
+    },
+    "str_svc_house_blend_desc": {
+      "source": "placeholder",
+      "canonical": "Balanced espresso and filter blends designed to be reliable, comforting, and easy to dial in.",
+      "editorMeta": {
+        "label": "Service 2 — description",
+        "multiline": true
+      }
+    },
+    "str_svc_house_blend_price": {
+      "source": "placeholder",
+      "canonical": "From [price] / 250g",
+      "editorMeta": {
+        "label": "Service 2 — price"
+      }
+    },
+    "str_svc_house_blend_cta": {
+      "source": "placeholder",
+      "canonical": "Enquire",
+      "editorMeta": {
+        "label": "Service 2 — CTA label"
+      }
+    },
+    "str_svc_subscription_title": {
+      "source": "placeholder",
+      "canonical": "Coffee subscriptions",
+      "editorMeta": {
+        "label": "Service 3 — title"
+      }
+    },
+    "str_svc_subscription_desc": {
+      "source": "placeholder",
+      "canonical": "Fresh coffee delivered on a schedule that suits you — pause, swap, or cancel anytime.",
+      "editorMeta": {
+        "label": "Service 3 — description",
+        "multiline": true
+      }
+    },
+    "str_svc_subscription_price": {
+      "source": "placeholder",
+      "canonical": "From [price] / month",
+      "editorMeta": {
+        "label": "Service 3 — price"
+      }
+    },
+    "str_svc_subscription_cta": {
+      "source": "placeholder",
+      "canonical": "Start a subscription",
+      "editorMeta": {
+        "label": "Service 3 — CTA label"
+      }
+    },
+    "str_svc_wholesale_title": {
+      "source": "placeholder",
+      "canonical": "Wholesale & cafés",
+      "editorMeta": {
+        "label": "Service 4 — title"
+      }
+    },
+    "str_svc_wholesale_desc": {
+      "source": "placeholder",
+      "canonical": "Coffee, training, and ongoing support for cafés, restaurants, and offices that take their brew seriously.",
+      "editorMeta": {
+        "label": "Service 4 — description",
+        "multiline": true
+      }
+    },
+    "str_svc_wholesale_price": {
+      "source": "placeholder",
+      "canonical": "Custom pricing",
+      "editorMeta": {
+        "label": "Service 4 — price"
+      }
+    },
+    "str_svc_wholesale_cta": {
+      "source": "placeholder",
+      "canonical": "Talk to us",
+      "editorMeta": {
+        "label": "Service 4 — CTA label"
+      }
+    },
+    "str_contact_hero_headline": {
+      "source": "placeholder",
+      "canonical": "Say hello",
+      "editorMeta": {
+        "label": "Contact hero — headline"
+      }
+    },
+    "str_contact_hero_subhead": {
+      "source": "placeholder",
+      "canonical": "Questions about a coffee, a subscription, or wholesale? Drop us a line and we'll get back to you soon.",
+      "editorMeta": {
+        "label": "Contact hero — subhead",
+        "multiline": true
+      }
+    },
+    "str_contact_form_heading": {
+      "source": "placeholder",
+      "canonical": "Send us a message",
+      "editorMeta": {
+        "label": "Contact form — heading"
+      }
+    },
+    "str_contact_form_intro": {
+      "source": "placeholder",
+      "canonical": "Fill in the form and we'll reply by email — usually within a working day.",
+      "editorMeta": {
+        "label": "Contact form — intro",
+        "multiline": true
+      }
+    },
+    "str_contact_form_submit": {
+      "source": "placeholder",
+      "canonical": "Send message",
+      "editorMeta": {
+        "label": "Contact form — submit label"
+      }
+    },
+    "str_contact_form_success": {
+      "source": "placeholder",
+      "canonical": "Thanks — your message is on its way. We'll be in touch soon.",
+      "editorMeta": {
+        "label": "Contact form — success message"
+      }
+    },
+    "str_contact_form_error": {
+      "source": "placeholder",
+      "canonical": "Something went wrong sending your message. Please try again or email us directly.",
+      "editorMeta": {
+        "label": "Contact form — error message"
+      }
+    },
+    "str_contact_form_field_name": {
+      "source": "authored",
+      "canonical": "Your Name",
+      "editorMeta": {
+        "label": "Form field — name label"
+      }
+    },
+    "str_contact_form_field_email": {
+      "source": "authored",
+      "canonical": "Email Address",
+      "editorMeta": {
+        "label": "Form field — email label"
+      }
+    },
+    "str_contact_form_field_message": {
+      "source": "authored",
+      "canonical": "Message",
+      "editorMeta": {
+        "label": "Form field — message label"
+      }
+    },
+    "str_soc_instagram_handle": {
+      "source": "placeholder",
+      "canonical": "@brewberry",
+      "editorMeta": {
+        "label": "Instagram handle"
+      }
+    },
+    "str_soc_facebook_handle": {
+      "source": "placeholder",
+      "canonical": "Brewberry",
+      "editorMeta": {
+        "label": "Facebook page name"
+      }
+    },
+    "str_alt_logo": {
+      "source": "placeholder",
+      "canonical": "Brewberry logo",
+      "editorMeta": {
+        "label": "Alt — logo"
+      }
+    },
+    "str_alt_og_default": {
+      "source": "placeholder",
+      "canonical": "Brewberry — small-batch coffee roastery",
+      "editorMeta": {
+        "label": "Alt — default share image"
+      }
+    },
+    "str_alt_home_hero_bg": {
+      "source": "placeholder",
+      "canonical": "Freshly roasted coffee beans pouring from a roaster",
+      "editorMeta": {
+        "label": "Alt — home hero background"
+      }
+    },
+    "str_alt_about_hero_bg": {
+      "source": "placeholder",
+      "canonical": "Inside the Brewberry roastery",
+      "editorMeta": {
+        "label": "Alt — about hero background"
+      }
+    },
+    "str_alt_services_hero_bg": {
+      "source": "placeholder",
+      "canonical": "Bags of Brewberry coffee lined up on a shelf",
+      "editorMeta": {
+        "label": "Alt — services hero background"
+      }
+    },
+    "str_alt_icon_bean": {
+      "source": "placeholder",
+      "canonical": "Coffee bean icon",
+      "editorMeta": {
+        "label": "Alt — bean icon"
+      }
+    },
+    "str_alt_icon_cup": {
+      "source": "placeholder",
+      "canonical": "Coffee cup icon",
+      "editorMeta": {
+        "label": "Alt — cup icon"
+      }
+    },
+    "str_alt_icon_box": {
+      "source": "placeholder",
+      "canonical": "Subscription box icon",
+      "editorMeta": {
+        "label": "Alt — box icon"
+      }
+    },
+    "str_alt_icon_truck": {
+      "source": "placeholder",
+      "canonical": "Delivery truck icon",
+      "editorMeta": {
+        "label": "Alt — truck icon"
+      }
+    },
+    "str_alt_icon_flame": {
+      "source": "placeholder",
+      "canonical": "Flame icon",
+      "editorMeta": {
+        "label": "Alt — flame icon"
+      }
+    },
+    "str_alt_icon_leaf": {
+      "source": "placeholder",
+      "canonical": "Leaf icon",
+      "editorMeta": {
+        "label": "Alt — leaf icon"
+      }
+    },
+    "str_alt_icon_calendar": {
+      "source": "placeholder",
+      "canonical": "Calendar icon",
+      "editorMeta": {
+        "label": "Alt — calendar icon"
+      }
+    }
+  },
+  "assets": {
+    "ast_logo": {
+      "id": "ast_logo",
+      "kind": "logo",
+      "intent": "brand-logo",
+      "altTextId": "str_alt_logo",
+      "editorMeta": {
+        "label": "Brand logo",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_og_default": {
+      "id": "ast_og_default",
+      "kind": "image",
+      "intent": "og-default",
+      "altTextId": "str_alt_og_default",
+      "editorMeta": {
+        "label": "Default share image",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_home_hero_bg": {
+      "id": "ast_home_hero_bg",
+      "kind": "image",
+      "intent": "hero-background",
+      "altTextId": "str_alt_home_hero_bg",
+      "editorMeta": {
+        "label": "Home hero background",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_about_hero_bg": {
+      "id": "ast_about_hero_bg",
+      "kind": "image",
+      "intent": "hero-background",
+      "altTextId": "str_alt_about_hero_bg",
+      "editorMeta": {
+        "label": "About hero background",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_services_hero_bg": {
+      "id": "ast_services_hero_bg",
+      "kind": "image",
+      "intent": "hero-background",
+      "altTextId": "str_alt_services_hero_bg",
+      "editorMeta": {
+        "label": "Services hero background",
+        "replaceableViaAdmin": true
+      }
+    },
+    "ast_icon_bean": {
+      "id": "ast_icon_bean",
+      "kind": "icon",
+      "intent": "service-icon",
+      "altTextId": "str_alt_icon_bean",
+      "editorMeta": {
+        "label": "Bean icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_cup": {
+      "id": "ast_icon_cup",
+      "kind": "icon",
+      "intent": "service-icon",
+      "altTextId": "str_alt_icon_cup",
+      "editorMeta": {
+        "label": "Cup icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_box": {
+      "id": "ast_icon_box",
+      "kind": "icon",
+      "intent": "service-icon",
+      "altTextId": "str_alt_icon_box",
+      "editorMeta": {
+        "label": "Box icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_truck": {
+      "id": "ast_icon_truck",
+      "kind": "icon",
+      "intent": "service-icon",
+      "altTextId": "str_alt_icon_truck",
+      "editorMeta": {
+        "label": "Truck icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_flame": {
+      "id": "ast_icon_flame",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_flame",
+      "editorMeta": {
+        "label": "Flame icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_leaf": {
+      "id": "ast_icon_leaf",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_leaf",
+      "editorMeta": {
+        "label": "Leaf icon",
+        "replaceableViaAdmin": false
+      }
+    },
+    "ast_icon_calendar": {
+      "id": "ast_icon_calendar",
+      "kind": "icon",
+      "intent": "feature-icon",
+      "altTextId": "str_alt_icon_calendar",
+      "editorMeta": {
+        "label": "Calendar icon",
+        "replaceableViaAdmin": false
+      }
+    }
+  }
+}

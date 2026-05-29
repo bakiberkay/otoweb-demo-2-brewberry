@@ -1,0 +1,15 @@
+{
+  "str_brand_name": "Brewberry",
+  "str_brand_tagline": "Small-batch coffee, roasted with care",
+  "str_contact_email": "hello@brewberry.example",
+  "str_contact_phone": "(555) 010-0199",
+  "str_seo_default_title": "Brewberry — Small-batch coffee roastery",
+  "str_seo_default_description": "Freshly roasted single-origin and blend coffees, delivered to homes, offices, and cafés.",
+  "str_home_hero_headline": "Coffee roasted the way it should be.",
+  "str_home_hero_subhead": "We roast small batches of single-origin and blend coffees every week, then ship them out within days so every cup tastes its best.",
+  "str_home_hero_cta_primary": "Shop our coffees",
+  "str_cta_heading": "Let's brew something good together",
+  "str_cta_body": "Whether you're after a single bag, a monthly subscription, or wholesale for your café, we'd love to hear from you.",
+  "str_cta_primary_label": "Get in touch",
+  "str_contact_hero_headline": "Say hello"
+}
